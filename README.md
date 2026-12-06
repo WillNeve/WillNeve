@@ -1,8 +1,8 @@
 # Hi! Im Will 👋
-☕🥐👨‍💻
+☕🥐🌲👨‍💻
 
 ## Work:
-- 🍊 Growth Engineer @ [Fyxer](https://fyxer.com) 
+- 🍊 Growth / Product Engineer @ [Fyxer](https://fyxer.com) 
 - (inactive) 🍎 Lecturer / Lead Teacher @ [Le Wagon London](https://www.lewagon.com/london)
 
 ## Website:
